@@ -1,20 +1,16 @@
-## Hi!
-⚡I'm a Computer Science undergrad with experience in Java, SQL, C++ and Python-based systems, focused 
- on building computational models, physics simulations, and AI-assisted development tools.
+# Hi, I'm Eiman! 👋
 
-🔭 I'm interested in machine learning, simulation, and intelligent systems, with exposure to building structured software
-systems and working on research-oriented technical problems
-<!--
-**eiman-fatimaa/eiman-fatimaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at NUST, interested in building things at the intersection of **software engineering, artificial intelligence and computational science**.
 
-Here are some ideas to get you started:
+My interests range from machine learning and intelligent systems to algorithms, simulations and the occasional physics-inspired rabbit hole.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- Fun fact: ...
--->
+### 🔭 Currently exploring
+- Machine Learning and Computer Vision
+- Algorithms, competitive programming and problem-solving
+- Computational modelling and scientific computing
+- Full-stack development and intelligent applications
+
+### A little more about me
+
+Physics Olympiad alum. Interested in the mathematics behind computation, curious about how things work under the hood, and always looking for something interesting to build.
+
