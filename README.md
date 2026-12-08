@@ -1,16 +1,18 @@
 # Hi, I'm Eiman! 👋
+CS undergrad @ NUST.
 
-Computer Science undergraduate at NUST, interested in building things at the intersection of **software engineering, artificial intelligence and computational science**.
+I like understanding how things work, especially when the answer involves a little too much mathematics.
 
-My interests range from machine learning and intelligent systems to algorithms, simulations and the occasional physics-inspired rabbit hole.
+Interested in algorithms, machine learning, computer vision, quantum computing, cryptography, and computational physics. I enjoy building things from scratch, getting into the details of how they work, and exploring ideas that blur the line between computer science and the physical world.
 
-### 🔭 Currently exploring
-- Machine Learning and Computer Vision
-- Algorithms, competitive programming and problem-solving
-- Computational modelling and scientific computing
-- Full-stack development and intelligent applications
+### Currently exploring
+- Machine Learning & Computer Vision
+- Algorithms, competitive programming & computational problem-solving
+- Quantum Computing & Cryptography
+- Physics simulations, computational modelling & scientific computing
+- Systems programming and graphics
 
-### A little more about me
+Physics Olympiad alum. Still obsessed with the underlying mechanics of things, just with a different set of tools now.
 
-Physics Olympiad alum. Interested in the mathematics behind computation, curious about how things work under the hood, and always looking for something interesting to build.
+Usually learning something, building something, or wondering if there's a way to simulate it.
 
