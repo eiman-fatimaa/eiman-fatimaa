@@ -1,5 +1,4 @@
 # Hi, I'm Eiman! 👋
-CS undergrad @ NUST.
 
 I like understanding how things work, especially when the answer involves a little too much mathematics.
 
